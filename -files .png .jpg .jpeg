@@ -1,0 +1,18 @@
+[33mcommit ed4178e4e758cba1f73e3c6274abf4ed10f0da67[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Vamshikrishna <nanivamshikrishna490@gmail.com>
+Date:   Sun Dec 13 14:14:14 2026 +0530
+
+    Add Windows Security Event Log Monitoring and Analysis project
+
+ 1-Project-Overview/README.md                  | 123 [32m+++++++++++++[m
+ 10-Testing-and-Results/README.md              | 202 [32m+++++++++++++++++++++[m
+ 11-Conclusion-and-Learning-Outcomes/README.md | 130 [32m++++++++++++++[m
+ 2-Lab-setup-and-Architecture/README.MD        | 220 [32m+++++++++++++++++++++++[m
+ 3-Wazuh-Agent-installation/README.md          | 227 [32m+++++++++++++++++++++++[m
+ 4-Windows-Security-Event-Collection/README.md | 228 [32m++++++++++++++++++++++++[m
+ 5-Event-ID-4624-Successful-Logon/README.md    | 220 [32m+++++++++++++++++++++++[m
+ 6-Event-ID-4625-Failed-Logon/README.md        | 235 [32m++++++++++++++++++++++++[m
+ 7-Event-ID-4688-Process-Creation/README.md    | 247 [32m++++++++++++++++++++++++++[m
+ 8-Custom-Rule-Configuration/README.md         | 207 [32m+++++++++++++++++++++[m
+ 9-Alert-Analysis-and-Investigation/README.md  | 228 [32m++++++++++++++++++++++++[m
+ 11 files changed, 2267 insertions(+)
